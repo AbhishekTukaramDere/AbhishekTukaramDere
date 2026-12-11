@@ -1,75 +1,91 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Abhishek%20Dere&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Web%20%7C%20Mobile%20%7C%20Backend&descAlignY=55&descAlign=62" alt="header" />
-</div>
+# Hi, I'm Abhishek Dere
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=20B2AA&center=true&vCenter=true&width=500&lines=Software+Developer;Full+Stack+Engineer;Mobile+%26+Web+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
-  </a>
-</div>
+### Software Engineer | Python & Flask | AI Automation | C# / .NET / WPF
 
-<div align="center">
+I build backend services, AI-assisted workflows, and industrial desktop applications. Based in Pune, India, I currently work as a Junior Software Engineer (R&D) at Electronica Mechatronic Systems India Pvt. Ltd.
 
-  <a href="https://www.linkedin.com/in/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abheedere@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/AbhishekTukaramDere">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+My work spans Python REST APIs, LLM-based customer engagement automation, and WPF applications for industrial measurement and hardware integration.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/abhishekdere04) · [Email](mailto:abheedere@gmail.com)
 
-<br />
+## What I Work On
 
-### 👨‍💻 About Me
+- **Python backend engineering:** Flask services, REST APIs, SQL data access, debugging, and automated testing with pytest.
+- **AI automation:** LLM integrations, multi-agent workflows, intent and sentiment classification, and routing customer inquiries for automated responses or human follow-up.
+- **C# desktop engineering:** WPF applications using MVVM, reusable UI components, localization, asynchronous operations, and camera and device integration.
 
-I am a skilled **Software Developer** with a passion for building reliable, test-driven applications. My expertise spans across **Java Development**, **Mobile App Development (Flutter)**, and **Web Technologies**. I thrive in Agile environments, committed to writing clean code, efficient debugging, and leveraging automated testing to ensure high usability standards.
+## Experience
 
-*   🔭 I’m currently working on advanced **Java** and **Flutter** projects.
-*   🌱 I’m currently learning **AI/ML** and **Prompt Engineering**.
-*   💬 Ask me about **Java, Flutter, Python, and System Design**.
-*   ⚡ Fun fact: I strive to optimize database interactions to enhance application responsiveness (achieved 34% improvement in a recent project!).
+### Junior Software Engineer (R&D)
+**Electronica Mechatronic Systems India Pvt. Ltd., Pune**  
+**February 2026 - Present**
 
----
+- Develop and maintain a production Vision Measurement System using C#, .NET Framework 4.8, WPF, XAML, and MVVM.
+- Build image snapshot, zoom/pan, navigation, notes, and measurement workflows.
+- Implement application-wide multilingual localization and reusable controls, styles, templates, and value converters.
+- Work with async/await, Tasks, and Dispatcher to keep the UI responsive during background operations and hardware interaction.
+- Integrate camera SDKs and serial/USB device communication, and investigate defects across application state, threading, and business logic.
+- Work on sensor-data collection, monitoring, and synchronization using Python/Flask and C#/.NET.
 
-### 🛠️ Languages and Tools
+### Graduate Engineer Trainee / Software Trainee Intern
+**Young Elements India Pvt. Ltd., Pune**  
+**February 2025 - January 2026**
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,dart,python,cpp,c,html,css,js,react,flutter" alt="Languages & Frameworks" />
-    <br />
-    <br />
-    <img src="https://skillicons.dev/icons?i=spring,django,fastapi,firebase,mysql,git,github,vscode,linux,aws" alt="Tools & DBs" />
-  </a>
-</div>
+- **Graduate Engineer Trainee:** May 2025 - January 2026
+- **Software Trainee Intern:** February 2025 - April 2025
 
----
+Worked on an internal banking application for **Barclays**, supporting customer records, requests, and workflow management.
 
-### 💼 Professional Experience
+- Developed Python/Flask services and REST APIs for customer data retrieval, request processing, and workflow updates.
+- Built C# backend services and ASP.NET Core Web API endpoints with Entity Framework Core and SQL Server.
+- Wrote pytest tests for API behavior, business logic, and bug fixes.
+- Investigated defects and delivered enhancements using Git/GitLab workflows.
 
-#### **Java Developer Intern** @ *Young Element India*
-*(Apr 2025 – Sep 2025)*
-*   Developed and maintained robust Java-based modules, significantly improving system reliability.
-*   Optimized database interactions with **MySQL** and **Firebase**, enhancing responsiveness by **34%**.
-*   Collaborated on client requirements and adhered to strict coding standards.
+### Flutter Developer Intern
+**Incubators Systems Pvt. Ltd., Pune**  
+**January 2024 - March 2024**
 
-#### **Mobile App Development Intern** @ *Incubators Systems Pvt. Ltd*
-*(Sep 2024 – Dec 2024)*
-*   Built interactive and responsive UIs using **React.js**.
-*   Implemented state management solutions (Provider) and custom UI/UX components.
-*   Ensured optimal performance across devices following user-centered design principles.
+- Built mobile application screens, reusable widgets, and features using Flutter and Dart.
+- Fixed functional and UI defects and supported testing and maintenance of an existing application.
 
----
+## Selected Work
 
-### 🚀 Projects
+### AI-Powered Customer Engagement Automation
+**OpenClaw · LLMs · Multi-Agent Workflows**
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **JourneySync App** | A travel collaboration app enabling syncing of travel plans, real-time chat, location sharing, and notifications. | Flutter, Provider, REST APIs |
-| **LegalHelper** | A comprehensive legal service ecosystem connecting Citizens, Lawyers, and Students, featuring an AI chatbot (Gemini API). | Flutter, Firebase, AI/ML |
-| **Share My Ride** | A ride-sharing platform for long-distance booking with user authentication and admin dashboard. | Flutter, Auth Systems |
+Built a showroom sales and customer engagement workflow that:
 
----
+- Runs personalized promotional email campaigns.
+- Classifies customer replies by intent and sentiment and extracts actionable feedback.
+- Responds to routine inquiries and escalates complex or ambiguous requests to the support team.
+
+### Industrial Vision Measurement Software
+**C# · .NET Framework 4.8 · WPF · XAML · MVVM**
+
+Contribute to production software for industrial metrology, with a focus on measurement workflows, image interaction, multilingual interfaces, and responsive desktop behavior during hardware operations.
+
+### Python Backend Services
+**Python · Flask · REST APIs · SQL · pytest**
+
+Developed services for customer records and request workflows, including database operations, API functionality, debugging, and automated tests.
+
+## Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| Python & Backend | Python, Flask, REST APIs, SQL, pytest |
+| AI & Automation | LLM APIs, OpenClaw, multi-agent workflows, RAG, vector databases |
+| C# & Desktop | C#, .NET Framework 4.8, WPF, XAML, MVVM, localization |
+| Integration & Concurrency | async/await, Tasks, Dispatcher, camera SDKs, serial/USB communication |
+| .NET Backend & Data | ASP.NET Core Web API, Entity Framework Core, SQL Server, MySQL |
+| Development Tools | Git, GitLab, Visual Studio, VS Code |
+| Additional Experience | Flutter, Dart |
+
+## Education
+
+**Bachelor of Engineering in Information Technology**  
+Zeal College of Engineering, Pune · **2021 - 2025**
+
+## Connect
+
+Interested in discussing Python backend development, AI automation, or C# WPF engineering? Reach me on [LinkedIn](https://www.linkedin.com/in/abhishekdere04) or by [email](mailto:abheedere@gmail.com).
